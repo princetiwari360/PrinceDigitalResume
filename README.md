@@ -396,4 +396,218 @@
             </div>
         </header>
 
-        <div
+        <div class="resume-body">
+            <!-- Professional Summary Section -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-bullseye"></i> Professional Summary
+                </h2>
+                <div class="section-content">
+                    <p class="career-objective">
+                        MCA graduate with a strong foundation in full-stack web development using the MERN stack. Hands-on experience building responsive web applications through a 6-month Web Developer internship and multiple real-world projects. Skilled in React.js, Node.js, Express.js, REST APIs and MySQL, with solid knowledge of Object-Oriented Programming, Data Structures and Algorithms. Seeking a Software Developer role to build reliable, user-friendly web solutions.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Technical Skills Section -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-laptop-code"></i> Technical Skills
+                </h2>
+                <div class="section-content">
+                    <div class="skills-container">
+                        <div class="skill-category">
+                            <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                            <ul class="skill-list">
+                                <li class="skill-item">JavaScript</li>
+                                <li class="skill-item">SQL</li>
+                                <li class="skill-item">HTML</li>
+                                <li class="skill-item">CSS</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3><i class="fas fa-desktop"></i> Frontend</h3>
+                            <ul class="skill-list">
+                                <li class="skill-item">React.js</li>
+                                <li class="skill-item">React Router</li>
+                                <li class="skill-item">React Hooks</li>
+                                <li class="skill-item">Bootstrap</li>
+                                <li class="skill-item">Responsive Design</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3><i class="fas fa-server"></i> Backend</h3>
+                            <ul class="skill-list">
+                                <li class="skill-item">Node.js</li>
+                                <li class="skill-item">Express.js</li>
+                                <li class="skill-item">REST APIs</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3><i class="fas fa-database"></i> Database</h3>
+                            <ul class="skill-list">
+                                <li class="skill-item">MySQL</li>
+                                <li class="skill-item">Database Design</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3><i class="fas fa-tools"></i> Tools</h3>
+                            <ul class="skill-list">
+                                <li class="skill-item">Git</li>
+                                <li class="skill-item">GitHub</li>
+                                <li class="skill-item">VS Code</li>
+                                <li class="skill-item">Eclipse</li>
+                                <li class="skill-item">Android Studio</li>
+                                <li class="skill-item">Microsoft Excel</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3><i class="fas fa-brain"></i> Core Concepts</h3>
+                            <ul class="skill-list">
+                                <li class="skill-item">OOP</li>
+                                <li class="skill-item">Data Structures</li>
+                                <li class="skill-item">Algorithms</li>
+                                <li class="skill-item">SDLC</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Work Experience Section -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-briefcase"></i> Experience
+                </h2>
+                <div class="section-content">
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div class="experience-role">Web Developer Intern</div>
+                            <div class="experience-date">Dec 2025 - May 2026</div>
+                        </div>
+                        <div class="experience-company">Ishanix Custom Software and AI Solutions</div>
+                        <ul class="bullet-list">
+                            <li>Developed responsive web applications using React.js, reusable components and REST APIs.</li>
+                            <li>Built reusable UI components and managed application state to keep the codebase clean and maintainable.</li>
+                            <li>Integrated frontend screens with backend REST APIs to display and update data dynamically.</li>
+                            <li>Used Git and GitHub for version control and team collaboration.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-project-diagram"></i> Projects
+                </h2>
+                <div class="section-content">
+                    <div class="project-grid">
+                        <div class="project-card">
+                            <div>
+                                <h3 class="project-title">
+                                    <i class="fas fa-shopping-cart"></i> E-Commerce Platform
+                                </h3>
+                                <ul class="project-bullets">
+                                    <li>Built a fully responsive e-commerce website with product filtering, sorting, shopping cart and wishlist using React Hooks.</li>
+                                    <li>Designed dynamic product pages with image gallery, size selection and add-to-cart functionality.</li>
+                                    <li>Improved load speed through code splitting and lazy loading.</li>
+                                </ul>
+                            </div>
+                            <div class="skill-list">
+                                <span class="skill-item">HTML</span>
+                                <span class="skill-item">CSS</span>
+                                <span class="skill-item">JavaScript</span>
+                                <span class="skill-item">React.js</span>
+                                <span class="skill-item">Node.js</span>
+                                <span class="skill-item">SQL</span>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div>
+                                <h3 class="project-title">
+                                    <i class="fas fa-tint"></i> ELIXIR - Premium Mineral Water Store
+                                </h3>
+                                <ul class="project-bullets">
+                                    <li>Developed a modern, responsive e-commerce website for a mineral water brand with a user-friendly interface.</li>
+                                    <li>Implemented product catalog, search, category navigation and page routing using React Router.</li>
+                                    <li>Built reusable React components with efficient state management for a smooth user experience.</li>
+                                </ul>
+                            </div>
+                            <div class="skill-list">
+                                <span class="skill-item">React.js</span>
+                                <span class="skill-item">JavaScript</span>
+                                <span class="skill-item">Bootstrap</span>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div>
+                                <h3 class="project-title">
+                                    <i class="fas fa-graduation-cap"></i> Full Stack Master - Learning Platform
+                                </h3>
+                                <ul class="project-bullets">
+                                    <li>Built a full-stack learning platform with tutorials on HTML, CSS, JavaScript, React and Node.js.</li>
+                                    <li>Integrated animated video content with interactive code examples to increase user engagement.</li>
+                                    <li>Implemented course navigation with progress tracking and bookmark features.</li>
+                                </ul>
+                            </div>
+                            <div class="skill-list">
+                                <span class="skill-item">HTML</span>
+                                <span class="skill-item">CSS</span>
+                                <span class="skill-item">JavaScript</span>
+                                <span class="skill-item">React.js</span>
+                                <span class="skill-item">Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-graduation-cap"></i> Education
+                </h2>
+                <div class="section-content">
+                    <div class="education-grid">
+                        <div class="education-item">
+                            <div class="education-title">Master of Computer Applications (MCA)</div>
+                            <div class="education-subtitle">Galgotias University, Greater Noida</div>
+                            <div class="education-meta">
+                                <span>Jul 2024 - Jul 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="education-item">
+                            <div class="education-title">Bachelor of Computer Applications (BCA)</div>
+                            <div class="education-subtitle">SDGI, Ghaziabad</div>
+                            <div class="education-meta">
+                                <span>Jan 2021 - Feb 2024</span>
+                            </div>
+                        </div>
+
+                        <div class="education-item">
+                            <div class="education-title">Secondary Education</div>
+                            <div class="education-subtitle">High School, Jamunaha</div>
+                            <div class="education-meta">
+                                <span>Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer class="footer">
+            <p>Designed with ❤️ | Prince Tiwari | 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
