@@ -1,5 +1,5 @@
 
-<!-- <!DOCTYPE html> -->
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -642,11 +642,11 @@
             <p class="edu-date">Jan 2021 – Feb 2024</p>
           </article>
 
-          <article class="education-card">
+          <!-- <article class="education-card">
             <h3>High School</h3>
             <p>High School, Jamunaha</p>
             <p class="edu-date">Completed</p>
-          </article>
+          </article> -->
 
         </div>
       </section>
