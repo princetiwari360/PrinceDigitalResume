@@ -1,8 +1,9 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prince Tiwari - Resume</title>
+    <title>Prince Tiwari - Digital Resume</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
@@ -65,7 +66,7 @@
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 25px;
+            gap: 20px;
             margin-top: 20px;
         }
 
@@ -73,13 +74,24 @@
             display: flex;
             align-items: center;
             gap: 10px;
-            font-size: 1.05rem;
+            font-size: 1rem;
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        .contact-item a:hover {
+            opacity: 0.85;
+            text-decoration: underline;
         }
 
         .contact-icon {
             background: rgba(255, 255, 255, 0.2);
-            width: 40px;
-            height: 40px;
+            width: 36px;
+            height: 36px;
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -91,14 +103,14 @@
         }
 
         .section {
-            margin-bottom: 40px;
+            margin-bottom: 35px;
         }
 
         .section-title {
-            font-size: 1.8rem;
+            font-size: 1.7rem;
             color: var(--primary);
             margin-bottom: 20px;
-            padding-bottom: 10px;
+            padding-bottom: 8px;
             border-bottom: 3px solid var(--accent);
             position: relative;
             display: inline-block;
@@ -115,50 +127,50 @@
         }
 
         .section-content {
-            padding-left: 20px;
+            padding-left: 10px;
         }
 
         .career-objective {
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             line-height: 1.8;
             color: var(--dark);
         }
 
         .skills-container {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
             gap: 20px;
-            margin-top: 15px;
+            margin-top: 10px;
         }
 
         .skill-category {
             background: var(--light);
-            padding: 20px;
+            padding: 18px;
             border-radius: 8px;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
         }
 
         .skill-category h3 {
             color: var(--secondary);
-            margin-bottom: 15px;
-            font-size: 1.3rem;
+            margin-bottom: 12px;
+            font-size: 1.15rem;
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
         }
 
         .skill-list {
             list-style: none;
             display: flex;
             flex-wrap: wrap;
-            gap: 10px;
+            gap: 8px;
         }
 
         .skill-item {
             background: white;
-            padding: 8px 15px;
+            padding: 6px 13px;
             border-radius: 20px;
-            font-size: 0.95rem;
+            font-size: 0.9rem;
             border: 1px solid #e0e0e0;
             transition: all 0.3s ease;
         }
@@ -166,50 +178,60 @@
         .skill-item:hover {
             background: var(--secondary);
             color: white;
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(25, 118, 210, 0.3);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(25, 118, 210, 0.25);
         }
 
-        .education-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 25px;
-        }
-
-        .education-item {
+        .experience-card {
             background: var(--light);
-            padding: 20px;
+            padding: 22px;
             border-radius: 8px;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
-            position: relative;
             border-left: 4px solid var(--accent);
         }
 
-        .education-title {
-            font-size: 1.2rem;
-            font-weight: 600;
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 10px;
             margin-bottom: 5px;
+        }
+
+        .experience-role {
+            font-size: 1.25rem;
+            font-weight: 700;
             color: var(--dark);
         }
 
-        .education-subtitle {
-            font-size: 1.1rem;
-            color: var(--secondary);
-            margin-bottom: 8px;
+        .experience-date {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--gray);
         }
 
-        .education-meta {
-            display: flex;
-            justify-content: space-between;
-            color: var(--gray);
-            font-size: 0.95rem;
-            margin-top: 10px;
+        .experience-company {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--secondary);
+            margin-bottom: 12px;
+        }
+
+        .bullet-list {
+            padding-left: 20px;
+            color: var(--dark);
+        }
+
+        .bullet-list li {
+            margin-bottom: 8px;
+            font-size: 0.98rem;
         }
 
         .project-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 25px;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
         }
 
         .project-card {
@@ -219,113 +241,121 @@
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
             border-top: 4px solid var(--accent);
             transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
         }
 
         .project-card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-4px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
         }
 
         .project-title {
-            font-size: 1.2rem;
-            font-weight: 600;
+            font-size: 1.15rem;
+            font-weight: 700;
             margin-bottom: 10px;
             color: var(--dark);
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
         }
 
-        .project-description {
-            font-size: 1rem;
-            color: var(--gray);
+        .project-bullets {
+            padding-left: 18px;
             margin-bottom: 15px;
-            line-height: 1.6;
+            color: var(--gray);
+            font-size: 0.92rem;
         }
 
-        .certifications-list {
+        .project-bullets li {
+            margin-bottom: 6px;
+        }
+
+        .education-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
             gap: 20px;
         }
 
-        .certification-item {
+        .education-item {
             background: var(--light);
             padding: 20px;
             border-radius: 8px;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
-            border-right: 4px solid var(--accent);
+            border-left: 4px solid var(--accent);
         }
 
-        .certification-title {
+        .education-title {
             font-size: 1.1rem;
-            font-weight: 600;
+            font-weight: 700;
             margin-bottom: 5px;
             color: var(--dark);
         }
 
-        .certification-issuer {
-            color: var(--secondary);
+        .education-subtitle {
             font-size: 1rem;
+            color: var(--secondary);
+            margin-bottom: 8px;
+        }
+
+        .education-meta {
+            display: flex;
+            justify-content: space-between;
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-top: 8px;
         }
 
         .footer {
             background: var(--dark);
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 18px;
             font-size: 0.9rem;
         }
 
         @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
             .header {
                 padding: 30px 20px;
             }
 
             .name {
-                font-size: 2.2rem;
+                font-size: 2.1rem;
             }
 
             .title {
-                font-size: 1.2rem;
+                font-size: 1.15rem;
             }
 
             .contact-info {
                 flex-direction: column;
                 align-items: center;
-                gap: 15px;
+                gap: 12px;
             }
 
             .resume-body {
-                padding: 30px 20px;
+                padding: 25px 18px;
             }
 
             .skills-container,
             .education-grid,
-            .project-grid,
-            .certifications-list {
+            .project-grid {
                 grid-template-columns: 1fr;
             }
         }
 
-        /* Animation effects */
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
+            from { opacity: 0; transform: translateY(15px); }
             to { opacity: 1; transform: translateY(0); }
         }
 
         .section {
-            animation: fadeIn 0.6s ease-out forwards;
-        }
-
-        .section:nth-child(2) { animation-delay: 0.1s; }
-        .section:nth-child(3) { animation-delay: 0.2s; }
-        .section:nth-child(4) { animation-delay: 0.3s; }
-        .section:nth-child(5) { animation-delay: 0.4s; }
-        .section:nth-child(6) { animation-delay: 0.5s; }
-
-        .skill-item, .project-card, .education-item, .certification-item {
-            transition: all 0.3s ease;
+            animation: fadeIn 0.5s ease-out forwards;
         }
     </style>
 </head>
@@ -333,268 +363,37 @@
     <div class="resume-container">
         <header class="header">
             <h1 class="name">Prince Tiwari</h1>
-            <div class="title">Software Developer | Web Developer</div>
+            <div class="title">Software Developer | Full-Stack Web Developer (MERN)</div>
 
             <div class="contact-info">
                 <div class="contact-item">
-                    <div class="contact-icon">
-                        <i class="fas fa-phone"></i>
-                    </div>
-                    <span>+91 6203811578</span>
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <span>Noida, Uttar Pradesh, India</span>
                 </div>
-
                 <div class="contact-item">
-                    <div class="contact-icon">
-                        <i class="fas fa-envelope"></i>
-                    </div>
-                    <span>tiwariprince340@gmail.com</span>
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <a href="tel:+916203811578">+91 6203811578</a>
                 </div>
-
                 <div class="contact-item">
-                    <div class="contact-icon">
-                        <i class="fas fa-map-marker-alt"></i>
-                    </div>
-                    <span>Gopalganj, Bihar</span>
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <a href="mailto:tiwariprince340@gmail.com">tiwariprince340@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="contact-info" style="margin-top: 15px;">
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <a href="https://linkedin.com/in/princetiwariprincetiwari" target="_blank">linkedin.com/in/princetiwariprincetiwari</a>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fab fa-github"></i></div>
+                    <a href="https://github.com/princetiwari360" target="_blank">github.com/princetiwari360</a>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-globe"></i></div>
+                    <a href="https://princetiwari.in" target="_blank">princetiwari.in</a>
                 </div>
             </div>
         </header>
 
-        <div class="resume-body">
-            <!-- Career Objective Section -->
-            <section class="section">
-                <h2 class="section-title">
-                    <i class="fas fa-bullseye"></i> Career Objective
-                </h2>
-                <div class="section-content">
-                    <p class="career-objective">
-                        Looking for a role to utilize my
-                        technical skills for the growth of
-                        the organization as well as to
-                        enhance my knowledge.
-                    </p>
-                </div>
-            </section>
-
-            <!-- Technical Skills Section -->
-            <section class="section">
-                <h2 class="section-title">
-                    <i class="fas fa-laptop-code"></i> Technical & Skills
-                </h2>
-                <div class="section-content">
-                    <div class="skills-container">
-                        <div class="skill-category">
-                            <h3><i class="fas fa-brain"></i> Core Concepts</h3>
-                            <ul class="skill-list">
-                                <li class="skill-item">Data Structures & Algorithms</li>
-                                <li class="skill-item">Database Management System</li>
-                                <li class="skill-item">Object-Oriented Programming</li>
-                            </ul>
-                        </div>
-
-
-                        <div class="skill-category">
-                            <h3><i class="fas fa-code"></i> Programming Languages</h3>
-                            <ul class="skill-list">
-                                <li class="skill-item">C</li>
-                                <li class="skill-item">C++</li>
-                                <li class="skill-item">Java</li>
-                                <li class="skill-item">JavaScript</li>
-                                <li class="skill-item">Python</li>
-                            </ul>
-                        </div>
-
-                        <div class="skill-category">
-                            <h3><i class="fas fa-tools"></i> Technologies & Tools</h3>
-                            <ul class="skill-list">
-                                <li class="skill-item">MySQL</li>
-                                <li class="skill-item">GitHub</li>
-                                <li class="skill-item">HTML5</li>
-                                <li class="skill-item">CSS3</li>
-                                <li class="skill-item">React</li>
-                                <li class="skill-item">Node.js</li>
-                            </ul>
-                        </div>
-                        <div class="skill-category">
-                            <h3><i class="fas fa-brain"></i> PERSONAL ATTRIBUTE</h3>
-                            <ul class="skill-list">
-                                <li class="skill-item">Adaptability</li>
-                                <li class="skill-item">Communication</li>
-                                <li class="skill-item">Problem-solving</li>
-                                <li class="skill-item">Leadership</li>
-                                <li class="skill-item">Teamwork</li>
-                            </ul>
-                        </div>
-
-                    </div>
-                </div>
-
-            </section>
-
-
-            <!-- Education Section -->
-            <section class="section">
-                <h2 class="section-title">
-                    <i class="fas fa-graduation-cap"></i> Education
-                </h2>
-                <div class="section-content">
-                    <div class="education-grid">
-                        <div class="education-item">
-                            <div class="education-title">Master of Computer Applications (MCA)</div>
-                            <div class="education-subtitle">Galgotias University</div>
-                            <div class="education-meta">
-                                <span>2024 - 2026</span>
-                                <span>Greater Noida, UP</span>
-                            </div>
-                        </div>
-
-                        <div class="education-item">
-                            <div class="education-title">Bachelor of Computer Applications (BCA)</div>
-                            <div class="education-subtitle">SunderDeep Group Of Instutations</div>
-                            <div class="education-meta">
-                                <span>2021 - 2024</span>
-                                <span>Ghaziabad, UP</span>
-                            </div>
-                        </div>
-
-                        <div class="education-item">
-                            <div class="education-title">Senior Secondary (12th)</div>
-                            <div class="education-subtitle">Mentors Eduserv</div>
-                            <div class="education-meta">
-                                <span>2019 - 2020</span>
-                                <span>Patna, Bihar</span>
-                            </div>
-                        </div>
-
-                        <div class="education-item">
-                            <div class="education-title">Secondary (10th)</div>
-                            <div class="education-subtitle">St Merry Public Schol</div>
-                            <div class="education-meta">
-                                <span>2017 - 2018</span>
-                                <span>Gopalganj, Bihar</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Projects Section -->
-            <section class="section">
-                <h2 class="section-title">
-                    <i class="fas fa-project-diagram"></i> Projects
-                </h2>
-                <div class="section-content">
-                    <div class="project-grid">
-                        <div class="project-card">
-                            <h3 class="project-title">
-                                <i class="fas fa-code"></i> Programming in Java
-                            </h3>
-                            <p class="project-description">
-                                Developed multiple Java applications focusing on core programming concepts,
-                                data structures, and algorithms. Implemented OOP principles to create modular
-                                and reusable code.
-                            </p>
-                            <div class="skill-list">
-                                <span class="skill-item">Java</span>
-                                <span class="skill-item">OOP</span>
-                                <span class="skill-item">Algorithms</span>
-                            </div>
-                        </div>
-
-                        <div class="project-card">
-                            <h3 class="project-title">
-                                <i class="fas fa-dumbbell"></i> Gym Course Website
-                            </h3>
-                            <p class="project-description">
-                                Designed and developed a responsive website for fitness enthusiasts featuring
-                                workout programs, nutrition guides, and progress tracking.
-                            </p>
-                            <div class="skill-list">
-                                <span class="skill-item">HTML/CSS</span>
-                                <span class="skill-item">JavaScript</span>
-                                <span class="skill-item">Node.js</span>
-                            </div>
-                        </div>
-
-                        <div class="project-card">
-                            <h3 class="project-title">
-                                <i class="fas fa-book"></i> Find My Notes
-                            </h3>
-                            <p class="project-description">
-                                Created an educational platform for students to access and share study materials
-                                across various subjects. Features include search functionality, categorization,
-                                and user ratings.
-                            </p>
-                            <div class="skill-list">
-                                <span class="skill-item">React</span>
-                                <span class="skill-item">MySQL</span>
-                                <span class="skill-item">API Integration</span>
-                            </div>
-                        </div>
-                        <div class="project-card">
-                            <h3 class="project-title">
-                                <i class="fas fa-dumbbell"></i> Health Care Application
-                            </h3>
-                            <p class="project-description">
-                                A Web App that recommends Health Tips and provide
-                                Online health supplement And Suggest Diet Plane with many more Advancde features that will help in Daily Life.
-                            </p>
-                            <div class="skill-list">
-                                <span class="skill-item">HTML/CSS</span>
-                                <span class="skill-item">JavaScript</span>
-                                <span class="skill-item">Java</span>
-                                <!-- <span class="skill-item">SQL</span> -->
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Certifications Section -->
-            <section class="section">
-                <h2 class="section-title">
-                    <i class="fas fa-award"></i> Certifications
-                </h2>
-                <div class="section-content">
-                    <div class="certifications-list">
-                        <div class="certification-item">
-                            <div class="certification-title">Programming in Java</div>
-                            <div class="certification-issuer">ACSM</div>
-                        </div>
-
-                        <div class="certification-item">
-                            <div class="certification-title">Programming in C++</div>
-                            <div class="certification-issuer">SDGI Ghaziabad</div>
-                        </div>
-
-                        <div class="certification-item">
-                            <div class="certification-title">Developing Soft Skills and Personality</div>
-                            <div class="certification-issuer">SDGI Ghaziabad</div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Work Experience Section -->
-            <section class="section">
-                <h2 class="section-title">
-                    <i class="fas fa-briefcase"></i> Work Experience
-                </h2>
-                <div class="section-content">
-                    <div class="education-item">
-                        <div class="education-title">Fresher</div>
-                        <div class="education-subtitle">Seeking Entry-Level Opportunities</div>
-                        <p style="margin-top: 10px; color: var(--gray);">
-                            Eager to apply technical knowledge and problem-solving skills in a professional
-                            environment. Quick learner with strong foundational knowledge in Software Development & Web Development.
-                        </p>
-                    </div>
-                </div>
-            </section>
-        </div>
-
-        <footer class="footer">
-            <p>Designed with ❤️ | Prince Tiwari | 2025</p>
-        </footer>
-    </div>
-</body>
-</html>
+        <div
